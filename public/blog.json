@@ -1,0 +1,84 @@
+[
+{
+    "id":1,
+    "title":"daniel-korpai-hbTKIbuMmBI-unsplash",
+    "description":"Give a shoutout to Daniel Korpai on social or copy the text below to attribute.",
+    "currentBidPrice":2500,
+    "timeLeft":"3 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/RT1hxWKW/daniel-korpai-hb-TKIbu-Mm-BI-unsplash.jpg",
+    "Bids":23
+},
+{
+    "id":2,
+    "title":"rachit-tank-2cFZ_FB08UM-unsplash",
+    "description":"I am a young design learner from India. I love experimenting and taking up new tasks and challenges. My mind and body can always be found in an active(read hyper) state. From a pencil to pen tool, I am comfortable with working in any medium or style.",
+    "currentBidPrice":3000,
+    "timeLeft":"2 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/7JYKbvgv/rachit-tank-2c-FZ-FB08-UM-unsplash.jpg",
+    "Bids":11
+},
+{
+    "id":3,
+    "title":"fernando-andrade-potCPE_Cw8A-unsplash",
+    "description":"Mexican freelance designer, illustrator, amateur photographer and architecture student based on Mexico City.",
+    "currentBidPrice":3500,
+    "timeLeft":"1 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/jZzY9gSC/fernando-andrade-pot-CPE-Cw8-A-unsplash.jpg",
+    "Bids":30
+},
+{
+    "id":4,
+    "title":"eniko-kis-KsLPTsYaqIQ-unsplash",
+    "description":"Download free, beautiful high-quality photos curated by eniko.",
+    "currentBidPrice":4000,
+    "timeLeft":"5 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/xqD43YL0/eniko-kis-Ks-LPTs-Yaq-IQ-unsplash.jpg",
+    "Bids":17
+
+},
+{
+    "id":5,
+    "title":"a-m-zq6PhnDzHko-unsplash",
+    "description":"My name is Ali , I am Freelance photographer. I started a amateur photograph since 2000. Let's enjoy together the world of Photography, thanks for stopping by.",
+    "currentBidPrice":5000,
+    "timeLeft":"4 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/zhhGB7yz/a-m-zq6-Phn-Dz-Hko-unsplash.jpg",
+    "Bids":18
+
+},
+{
+    "id":6,
+    "title":"rachit-tank-2cFZ_FB08UM-unsplash",
+    "description":"I am a young design learner from India. I love experimenting and taking up new tasks and challenges. My mind and body can always be found in an active(read hyper) state. From a pencil to pen tool, I am comfortable with working in any medium or style.",
+    "currentBidPrice":3000,
+    "timeLeft":"2 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/7JYKbvgv/rachit-tank-2c-FZ-FB08-UM-unsplash.jpg",
+    "Bids":29
+},
+{
+    "id":7,
+    "title":"fernando-andrade-potCPE_Cw8A-unsplash",
+    "description":"Mexican freelance designer, illustrator, amateur photographer and architecture student based on Mexico City.",
+    "currentBidPrice":3500,
+    "timeLeft":"1 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/jZzY9gSC/fernando-andrade-pot-CPE-Cw8-A-unsplash.jpg",
+    "Bids":35
+},
+{
+    "id":8,
+    "title":"eniko-kis-KsLPTsYaqIQ-unsplash",
+    "description":"Download free, beautiful high-quality photos curated by eniko.",
+    "currentBidPrice":4000,
+    "timeLeft":"5 days left",
+    "bidsCount":false,
+    "image":"https://i.ibb.co.com/xqD43YL0/eniko-kis-Ks-LPTs-Yaq-IQ-unsplash.jpg",
+    "Bids":42
+}
+]
